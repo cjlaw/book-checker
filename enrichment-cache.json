@@ -6997,12 +6997,6 @@
     "author": "Miller, Kayla,",
     "il": "4-7"
   },
-  "BETTER TOGETHER CREATING COMMUNITY IN AN UNCERTAIN WORLD": {
-    "bibId": 162481,
-    "isbn": "9781459813007",
-    "author": "Tate, Nikki.",
-    "il": "3-6"
-  },
   "BESTIES WORK IT OUT": {
     "count": 2,
     "records": [
@@ -10880,12 +10874,6 @@
     "author": "Rocco, John,",
     "il": "P-2"
   },
-  "CAN WE HELP KIDS VOLUNTEERING TO HELP THEIR COMMUNITIES": {
-    "bibId": 164933,
-    "isbn": "9780763673673",
-    "author": "Ancona, George.",
-    "il": "K-3"
-  },
   "CAMPFIRE STORIES": {
     "bibId": 184697,
     "isbn": "9781534433502",
@@ -11435,12 +11423,6 @@
     "isbn": "9781442496804",
     "author": "Cronin, Doreen.",
     "il": "K-3"
-  },
-  "CASE OF THE MISSING CARROT CAKE": {
-    "bibId": 162576,
-    "isbn": "9781939547170",
-    "author": "Zemke, Deborah,",
-    "il": "1-4"
   },
   "CASE OF WINDY LAKE": {
     "bibId": 175218,
@@ -12206,12 +12188,6 @@
     "isbn": "9781338355901",
     "author": "DasGupta, Sayantani.",
     "il": "4-7"
-  },
-  "CHARACTER VAULT": {
-    "bibId": 201144,
-    "isbn": "9780062407443",
-    "author": "Revenson, Jody.",
-    "il": "Adult"
   },
   "CHARLIE HERNANDEZ AND THE CASTLE OF BONES": {
     "bibId": 184775,
@@ -14077,12 +14053,6 @@
     "isbn": "9780545215954",
     "author": "Bridwell, Norman.",
     "il": "P-2"
-  },
-  "CLOTHING IN DIFFERENT PLACES": {
-    "bibId": 159034,
-    "isbn": "9780778720102",
-    "author": "Morganelli, Adrianna, 1979-",
-    "il": "1-4"
   },
   "CLOUD KINGDOM": {
     "bibId": 184846,
@@ -17880,10 +17850,21 @@
     "il": "5-9"
   },
   "DIPER OVERLODE": {
-    "bibId": 195135,
-    "isbn": "9781419762949",
-    "author": "Kinney, Jeff,",
-    "il": "4-7"
+    "count": 2,
+    "records": [
+      {
+        "bibId": 195135,
+        "isbn": "9781419762949",
+        "author": "Kinney, Jeff,",
+        "il": "4-7"
+      },
+      {
+        "bibId": 211203,
+        "isbn": "9781419762949",
+        "author": "Kinney, Jeff.",
+        "il": "5-8"
+      }
+    ]
   },
   "DISCOVER HARPIES MINOTAURS AND OTHER MYTHICAL FANTASY BEASTS": {
     "bibId": 162724,
@@ -18725,21 +18706,10 @@
     "il": "2-5"
   },
   "DOG MAN": {
-    "count": 2,
-    "records": [
-      {
-        "bibId": 159232,
-        "isbn": "9780545581608",
-        "author": "Pilkey, Dav.",
-        "il": "1-4"
-      },
-      {
-        "bibId": 196597,
-        "isbn": "9781338611946",
-        "author": "Pilkey, Dav, 1966-",
-        "il": "3-6"
-      }
-    ]
+    "bibId": 196597,
+    "isbn": "9781338611946",
+    "author": "Pilkey, Dav, 1966-",
+    "il": "3-6"
   },
   "DOG ON A FROG": {
     "bibId": 157138,
@@ -18777,21 +18747,10 @@
     "il": "P-2"
   },
   "DOG MAN AND CAT KID": {
-    "count": 2,
-    "records": [
-      {
-        "bibId": 162731,
-        "isbn": "9780545935180",
-        "author": "Pilkey, Dav.",
-        "il": "1-4"
-      },
-      {
-        "bibId": 195463,
-        "isbn": "9781338741063",
-        "author": "Pilkey, Dav, 1966-",
-        "il": "3-6"
-      }
-    ]
+    "bibId": 162731,
+    "isbn": "9780545935180",
+    "author": "Pilkey, Dav.",
+    "il": "1-4"
   },
   "DOG TOWN": {
     "bibId": 203579,
@@ -19046,12 +19005,6 @@
     "isbn": "9780765388100",
     "author": "Cameron, W. Bruce.",
     "il": "9+"
-  },
-  "DOING YOUR PART SERVING YOUR COMMUNITY": {
-    "bibId": 159243,
-    "isbn": "9781433373671",
-    "author": "Rodgers, Kelly.",
-    "il": "3-6"
   },
   "DOGS PURPOSE MOTION PICTURE": {
     "bibId": 167600,
@@ -19593,12 +19546,6 @@
         "il": "K-3"
       }
     ]
-  },
-  "DOWN TO EARTH HOW KIDS HELP FEED THE WORLD": {
-    "bibId": 162737,
-    "isbn": "9781459804234",
-    "author": "Tate, Nikki.",
-    "il": "3-6"
   },
   "DR SEUSSS BOOK OF COLORS": {
     "bibId": 159259,
@@ -22680,12 +22627,6 @@
     "isbn": null,
     "author": "Jordan, Apple.",
     "il": "K-3"
-  },
-  "FAIR DEAL SHOPPING FOR SOCIAL JUSTICE": {
-    "bibId": 162802,
-    "isbn": "9781459810433",
-    "author": "Jones, Kari, 1966- author.",
-    "il": "3-6"
   },
   "FAIRY TALES SELECTIONS": {
     "bibId": 163242,
@@ -28585,12 +28526,6 @@
     "author": "Milgrim, David.",
     "il": "K-3"
   },
-  "GOING WILD HELPING NATURE THRIVE IN CITIES": {
-    "bibId": 162915,
-    "isbn": "9781459812871",
-    "author": "Mulder, Michelle, 1976-",
-    "il": "3-6"
-  },
   "GOLDEN SUN": {
     "bibId": 125776,
     "isbn": "9780375861949",
@@ -31292,12 +31227,6 @@
     "isbn": "9780553497106",
     "author": "Karas, G. Brian,",
     "il": "P-2"
-  },
-  "HARRY POTTER THE CHARACTER VAULT": {
-    "bibId": 201144,
-    "isbn": "9780062407443",
-    "author": "Revenson, Jody.",
-    "il": "Adult"
   },
   "HAT TRICK": {
     "bibId": 178659,
@@ -47490,19 +47419,25 @@
     "il": "K-3"
   },
   "MELTDOWN": {
-    "count": 2,
+    "count": 3,
     "records": [
       {
-        "bibId": 165248,
+        "bibId": 165582,
         "isbn": "9781419727436",
         "author": "Kinney, Jeff,",
-        "il": "4-7"
+        "il": "2-6"
       },
       {
         "bibId": 207773,
         "isbn": "9781419741999",
         "author": "Kinney, Jeff.",
         "il": "5-8"
+      },
+      {
+        "bibId": 165248,
+        "isbn": "9781419727436",
+        "author": "Kinney, Jeff,",
+        "il": "4-7"
       }
     ]
   },
@@ -53310,10 +53245,21 @@
     "il": "5-9"
   },
   "NO BRAINER": {
-    "bibId": 200452,
-    "isbn": "9781419766947",
-    "author": "Kinney, Jeff,",
-    "il": "4-7"
+    "count": 2,
+    "records": [
+      {
+        "bibId": 200720,
+        "isbn": "9781419766947",
+        "author": "Kinney, Jeff,",
+        "il": "2-6"
+      },
+      {
+        "bibId": 200452,
+        "isbn": "9781419766947",
+        "author": "Kinney, Jeff.",
+        "il": "5-8"
+      }
+    ]
   },
   "NO MORE NOISY NIGHTS": {
     "bibId": 201125,
@@ -54377,10 +54323,21 @@
     "il": "P-2"
   },
   "OLD SCHOOL": {
-    "bibId": 177723,
-    "isbn": "9781419717017",
-    "author": "Kinney, Jeff.",
-    "il": "4-7"
+    "count": 2,
+    "records": [
+      {
+        "bibId": 147994,
+        "isbn": "9781419717017",
+        "author": "Kinney, Jeff,",
+        "il": "2-6"
+      },
+      {
+        "bibId": 177723,
+        "isbn": "9781419717017",
+        "author": "Kinney, Jeff.",
+        "il": "4-7"
+      }
+    ]
   },
   "OLIVE AND THE BACKSTAGE GHOST": {
     "bibId": 178000,
@@ -57463,12 +57420,6 @@
     "author": "Zoehfeld, Kathleen Weidner.",
     "il": "K-3"
   },
-  "PHILANTHROPARTIES A PARTY PLANNING GUIDE FOR KIDS WHO WANT TO GIVE BACK": {
-    "bibId": 163419,
-    "isbn": "9781582705873",
-    "author": "Cerone, Lulu, author.",
-    "il": "4-7"
-  },
   "PHOTOSYNTHESIS": {
     "bibId": 160971,
     "isbn": "9781480746404",
@@ -58617,12 +58568,6 @@
     "isbn": "9780545788922",
     "author": "Antony, Steve.",
     "il": "K-3"
-  },
-  "POCKET CHANGE PITCHING IN FOR A BETTER WORLD": {
-    "bibId": 151610,
-    "isbn": "9781459809666",
-    "author": "Mulder, Michelle, 1976-",
-    "il": "3-6"
   },
   "PLEASE MR PANDA POR FAVOR SR PANDA": {
     "bibId": 187071,
@@ -64165,12 +64110,6 @@
     "author": "Sepahban, Lois.",
     "il": "2-5"
   },
-  "SAME SAME BUT DIFFERENT": {
-    "bibId": 163549,
-    "isbn": "9780805089462",
-    "author": "Kostecki-Shaw, Jenny Sue.",
-    "il": "K-3"
-  },
   "SAN ANTONIO SPURS": {
     "count": 2,
     "records": [
@@ -67495,28 +67434,10 @@
     "author": "Chhibber, Preeti,",
     "il": "4-7"
   },
-  "SIR CUMFERENCE AND THE FRACTION FAIRE": {
-    "bibId": 155224,
-    "isbn": "9781570917721",
-    "author": "Neuschwander, Cindy,",
-    "il": "2-5"
-  },
   "SINK OR SWIM": {
     "bibId": 145254,
     "isbn": "9780545415705",
     "author": "Mlynowski, Sarah.",
-    "il": "2-5"
-  },
-  "SIR CUMFERENCE AND THE FRACTON FAIRE A MATH ADVENTURE": {
-    "bibId": 155224,
-    "isbn": "9781570917721",
-    "author": "Neuschwander, Cindy,",
-    "il": "2-5"
-  },
-  "SIR CUMFERENCE AND THE GREAT KNIGHT OF ANGLELAND A MATH ADVENTURE": {
-    "bibId": 73245,
-    "isbn": "9781570911699",
-    "author": "Neuschwander, Cindy.",
     "il": "2-5"
   },
   "SISTER ROSETTA THARPE": {
@@ -67531,23 +67452,11 @@
     "author": "Olson, Jennifer Gray,",
     "il": "P-2"
   },
-  "SIR CUMFERENCE AND THE OFF THE CHARTS DESSERT A MATH ADVENTURE": {
-    "bibId": 161456,
-    "isbn": "9781570911996",
-    "author": "Neuschwander, Cindy.",
-    "il": "2-5"
-  },
   "SISTER VS BROTHER": {
     "bibId": 189571,
     "isbn": "9780399550744",
     "author": "Olson, Jennifer Gray,",
     "il": "P-2"
-  },
-  "SIR CUMFERENCE AND THE ROUNDABOUT BATTLE A MATH ADVENTURE": {
-    "bibId": 161457,
-    "isbn": "9781570917660",
-    "author": "Neuschwander, Cindy.",
-    "il": "2-5"
   },
   "SISTERS": {
     "bibId": 147034,
@@ -67560,12 +67469,6 @@
     "isbn": "9781524772383",
     "author": "Depken, Kristen L.,",
     "il": "P-2"
-  },
-  "SIR CUMFERENCE AND THE VIKINGS MAP A MATH ADVENTURE": {
-    "bibId": 161458,
-    "isbn": "9781570917929",
-    "author": "Neuschwander, Cindy.",
-    "il": "2-5"
   },
   "SITTING BULL LAKOTA WARRIOR AND DEFENDER OF HIS PEOPLE": {
     "bibId": 163598,
@@ -69676,12 +69579,6 @@
     "isbn": "9781626178441",
     "author": "Rechner, Amy.",
     "il": "3-6"
-  },
-  "SPEAKING TO YOUR DOG": {
-    "bibId": 189619,
-    "isbn": "9781640260573",
-    "author": "Rosen, Michael J.",
-    "il": "1-4"
   },
   "SPANIELS LOYAL HUNTING COMPANIONS": {
     "bibId": 189616,
@@ -77415,12 +77312,6 @@
     "isbn": "9781338846621",
     "author": "Pilkey, Dav, 1966-",
     "il": "2-5"
-  },
-  "TREEHOUSE COMIX PROUDLY PRESENTS DOG MAN": {
-    "bibId": 159232,
-    "isbn": null,
-    "author": "Pilkey, Dav.",
-    "il": null
   },
   "TREMENDA VACANZA A VILLA PITOCCA ENGLISH": {
     "bibId": 154387,
@@ -88090,12 +87981,6 @@
     "author": "Haughton, Chris.",
     "il": "K-3"
   },
-  "DOG MAN CAT KID": {
-    "bibId": 195463,
-    "isbn": "9781338741063",
-    "author": "Pilkey, Dav, 1966-",
-    "il": "3-6"
-  },
   "DOOMED TO DANCE": {
     "bibId": 160113,
     "isbn": "9780811876667",
@@ -88719,12 +88604,6 @@
     "isbn": "9780062975676",
     "author": "John, Jory.",
     "il": "K-3"
-  },
-  "TREE HOUSE COMIX PROUDLY PRESENTS DOG MAN AND CAT KID": {
-    "bibId": 195463,
-    "isbn": "9781338741063",
-    "author": "Pilkey, Dav, 1966-",
-    "il": "3-6"
   },
   "TREE HOUSE COMIX PROUDLY PRESENTS DOG MAN UNLEASHED": {
     "count": 2,
@@ -93102,18 +92981,6 @@
     "author": "Willems, Mo,",
     "il": "K-3 Perma-Bound Books"
   },
-  "LEBRON JAMES VERSUS MICHAEL JORDAN": {
-    "bibId": 202607,
-    "isbn": "9781728490878",
-    "author": "Greenberg, Keith Elliot, 1959- author.",
-    "il": "3-6"
-  },
-  "LEBRON JAMES VS MICHAEL JORDAN WHO WOULD WIN": {
-    "bibId": 202607,
-    "isbn": "9781728490878",
-    "author": "Greenberg, Keith Elliot, 1959- author.",
-    "il": "3-6"
-  },
   "LEGENDARY CREATURES MYTHICAL BEASTS AND SPIRITS FROM AROUND THE WORLD": {
     "bibId": 197243,
     "isbn": "9780316331876",
@@ -97267,30 +97134,6 @@
     "author": "Sachar, Louis, 1954-",
     "il": "3-6"
   },
-  "SIR CUMFERENCE AND THE DRAGON OF PI A MATH ADVENTURE": {
-    "bibId": 20628,
-    "isbn": null,
-    "author": "Neuschwander, Cindy.",
-    "il": "3-6"
-  },
-  "SIR CUMFERENCE AND THE FIRST ROUND TABLE A MATH ADVENTURE": {
-    "bibId": 20629,
-    "isbn": null,
-    "author": "Neuschwander, Cindy.",
-    "il": "3-6"
-  },
-  "SIR CUMFERENCE AND THE ISLE OF IMMETER A MATH ADVENTURE": {
-    "bibId": 35050,
-    "isbn": "9781570916816",
-    "author": "Neuschwander, Cindy.",
-    "il": "2-5 Perma-Bound Books"
-  },
-  "SIR CUMFERENCE AND THE SWORD IN THE CONE A MATH ADVENTURE": {
-    "bibId": 19157,
-    "isbn": null,
-    "author": "Neuschwander, Cindy.",
-    "il": "3-6"
-  },
   "SKIPPYJON JONES": {
     "bibId": 41104,
     "isbn": null,
@@ -97391,12 +97234,6 @@
     "bibId": 40503,
     "isbn": null,
     "author": "Korman, Gordon.",
-    "il": "3-6"
-  },
-  "SWORD IN THE CONE": {
-    "bibId": 19157,
-    "isbn": null,
-    "author": "Neuschwander, Cindy.",
     "il": "3-6"
   },
   "TACKY THE PENGUIN": {
@@ -98064,5 +97901,59 @@
     "isbn": "9780823458714",
     "author": "Diffee, Matthew, author, illustrator.",
     "il": "K-3"
+  },
+  "DIAPER OVERLOAD": {
+    "bibId": 211203,
+    "isbn": "9781419762949",
+    "author": "Kinney, Jeff.",
+    "il": "5-8"
+  },
+  "DIARY OF A WIMPY KID": {
+    "bibId": 211204,
+    "isbn": "9788993055023",
+    "author": "Kinney, Jeff.",
+    "il": "5-8"
+  },
+  "DIARY OF A WIMPY KID KOREAN": {
+    "bibId": 211204,
+    "isbn": "9788993055023",
+    "author": "Kinney, Jeff.",
+    "il": "5-8"
+  },
+  "DIARY OF A WIMPY KID LAST STRAW": {
+    "bibId": 160277,
+    "isbn": "9780810970687",
+    "author": "Kinney, Jeff.",
+    "il": "4-7"
+  },
+  "DIARY OF A WIMPY KID NO BRAINER": {
+    "bibId": 200720,
+    "isbn": "9781419766947",
+    "author": "Kinney, Jeff,",
+    "il": "2-6"
+  },
+  "DIARY OF A WIMPY KID OLD SCHOOL": {
+    "bibId": 147994,
+    "isbn": "9781419717017",
+    "author": "Kinney, Jeff,",
+    "il": "2-6"
+  },
+  "DIARY OF A WIMPY KID THE GETAWAY": {
+    "bibId": 156384,
+    "isbn": "9781419725456",
+    "author": "Kinney, Jeff.",
+    "il": "5-8"
+  },
+  "DIARY OF A WIMPY KID THE MELTDOWN": {
+    "bibId": 165582,
+    "isbn": "9781419727436",
+    "author": "Kinney, Jeff,",
+    "il": "2-6"
+  },
+  "DIARY OF A WIMPY KID THIRD WHEEL": {
+    "bibId": 115347,
+    "isbn": "9781419705847",
+    "author": "Kinney, Jeff.",
+    "il": "4-7"
   }
 }

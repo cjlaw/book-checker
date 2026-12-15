@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-15",
   "books": [
     {
       "title": "!Hoy volare!",
@@ -1314,12 +1314,6 @@
       "author": "Keys, Larry",
       "il": "3-6",
       "isbn": null
-    },
-    {
-      "title": "A fair deal : shopping for social justice",
-      "author": "Jones, Kari, 1966- author",
-      "il": "3-6",
-      "isbn": "9781459810433"
     },
     {
       "title": "A fairy-tale fall",
@@ -9236,12 +9230,6 @@
       "isbn": "9781481479554"
     },
     {
-      "title": "Better together : creating community in an uncertain world",
-      "author": "Tate, Nikki",
-      "il": "3-6",
-      "isbn": "9781459813007"
-    },
-    {
       "title": "Betty Bunny loves Easter",
       "author": "Kaplan, Michael B.",
       "il": "Pre-kindergarten",
@@ -12584,12 +12572,6 @@
       "isbn": "9781484799673"
     },
     {
-      "title": "Can we help? : kids volunteering to help their communities",
-      "author": "Ancona, George",
-      "il": "K-3",
-      "isbn": "9780763673673"
-    },
-    {
       "title": "Can we ring the Liberty Bell?",
       "author": "Rustad, Martha E. H. (Martha Elizabeth Hillman), 1975-",
       "il": "K-3",
@@ -13872,12 +13854,6 @@
       "author": "Millici, Nate",
       "il": "K-3",
       "isbn": "9781532144066"
-    },
-    {
-      "title": "Character vault",
-      "author": "Revenson, Jody",
-      "il": "Adult",
-      "isbn": "9780062407443"
     },
     {
       "title": "Charge of the lightning bugs",
@@ -15624,12 +15600,6 @@
       "author": "Arsenault, Isabelle, 1978-",
       "il": "K-3",
       "isbn": "9781419718816"
-    },
-    {
-      "title": "Clothing in different places",
-      "author": "Morganelli, Adrianna, 1979-",
-      "il": "1-4",
-      "isbn": "9780778720102"
     },
     {
       "title": "Cloud searchers",
@@ -18446,6 +18416,12 @@
       "isbn": "9781401291112"
     },
     {
+      "title": "Diaper overload",
+      "author": "Kinney, Jeff",
+      "il": "5-8",
+      "isbn": "9781419762949"
+    },
+    {
       "title": "Diary of a fly",
       "author": "Cronin, Doreen",
       "il": "K-3",
@@ -18468,6 +18444,12 @@
       "author": "Cronin, Doreen",
       "il": "K-3",
       "isbn": "9780060001537"
+    },
+    {
+      "title": "Diary of a wimpy kid",
+      "author": "Kinney, Jeff",
+      "il": "5-8",
+      "isbn": "9788993055023"
     },
     {
       "title": "Diary of a wimpy kid : dog days",
@@ -18500,16 +18482,58 @@
       "isbn": "9781419711329"
     },
     {
+      "title": "Diary of a wimpy kid : last straw",
+      "author": "Kinney, Jeff",
+      "il": "4-7",
+      "isbn": "9780810970687"
+    },
+    {
+      "title": "Diary of a wimpy kid : no brainer",
+      "author": "Kinney, Jeff",
+      "il": "2-6",
+      "isbn": "9781419766947"
+    },
+    {
+      "title": "Diary of a wimpy kid : old school",
+      "author": "Kinney, Jeff",
+      "il": "2-6",
+      "isbn": "9781419717017"
+    },
+    {
+      "title": "Diary of a wimpy kid : The getaway",
+      "author": "Kinney, Jeff",
+      "il": "5-8",
+      "isbn": "9781419725456"
+    },
+    {
       "title": "Diary of a wimpy kid : the long haul",
       "author": "Kinney, Jeff",
       "il": "5-8",
       "isbn": "9781419711893"
     },
     {
+      "title": "Diary of a wimpy kid : the meltdown",
+      "author": "Kinney, Jeff",
+      "il": "2-6",
+      "isbn": "9781419727436"
+    },
+    {
       "title": "Diary of a wimpy kid : the ugly truth",
       "author": "Kinney, Jeff",
       "il": "5-8",
       "isbn": "9787540546151"
+    },
+    {
+      "title": "Diary of a wimpy kid : third wheel",
+      "author": "Kinney, Jeff",
+      "il": "4-7",
+      "isbn": "9781419705847"
+    },
+    {
+      "title": "Diary of a wimpy kid. Korean",
+      "author": "Kinney, Jeff",
+      "il": "5-8",
+      "isbn": "9788993055023"
     },
     {
       "title": "Diary of a wombat",
@@ -18875,6 +18899,12 @@
       "title": "Diper overlode",
       "author": "Kinney, Jeff",
       "il": "4-7",
+      "isbn": "9781419762949"
+    },
+    {
+      "title": "Diper overlode",
+      "author": "Kinney, Jeff",
+      "il": "5-8",
       "isbn": "9781419762949"
     },
     {
@@ -19755,21 +19785,9 @@
     },
     {
       "title": "Dog man",
-      "author": "Pilkey, Dav",
-      "il": "1-4",
-      "isbn": "9780545581608"
-    },
-    {
-      "title": "Dog man",
       "author": "Pilkey, Dav, 1966-",
       "il": "3-6",
       "isbn": "9781338611946"
-    },
-    {
-      "title": "Dog Man & Cat Kid",
-      "author": "Pilkey, Dav, 1966-",
-      "il": "3-6",
-      "isbn": "9781338741063"
     },
     {
       "title": "Dog Man : a tale of two kitties",
@@ -19794,12 +19812,6 @@
       "author": "Pilkey, Dav",
       "il": "1-4",
       "isbn": "9780545935180"
-    },
-    {
-      "title": "Dog Man and Cat Kid",
-      "author": "Pilkey, Dav, 1966-",
-      "il": "3-6",
-      "isbn": "9781338741063"
     },
     {
       "title": "Dog Man unleashed",
@@ -20106,12 +20118,6 @@
       "author": "Pilkey, Dav, 1966-",
       "il": "2-5",
       "isbn": "9780152049492"
-    },
-    {
-      "title": "Doing your part : serving your community",
-      "author": "Rodgers, Kelly",
-      "il": "3-6",
-      "isbn": "9781433373671"
     },
     {
       "title": "Doktor Proktor og verdens undergang, kanskje. English",
@@ -20526,12 +20532,6 @@
       "author": "West, Alexandra",
       "il": "K-3",
       "isbn": "9781368008594"
-    },
-    {
-      "title": "Down to earth : how kids help feed the world",
-      "author": "Tate, Nikki",
-      "il": "3-6",
-      "isbn": "9781459804234"
     },
     {
       "title": "Downhill skiing",
@@ -28994,12 +28994,6 @@
       "isbn": "9781534489318"
     },
     {
-      "title": "Going wild : helping nature thrive in cities",
-      "author": "Mulder, Michelle, 1976-",
-      "il": "3-6",
-      "isbn": "9781459812871"
-    },
-    {
       "title": "Going, going, dragon!",
       "author": "Venable, Colleen A. F.",
       "il": "2-5",
@@ -31140,12 +31134,6 @@
       "author": "Baker, Felicity",
       "il": "2-5",
       "isbn": "9781338116762"
-    },
-    {
-      "title": "Harry Potter : the character vault",
-      "author": "Revenson, Jody",
-      "il": "Adult",
-      "isbn": "9780062407443"
     },
     {
       "title": "Harry Potter and the chamber of secrets",
@@ -41690,18 +41678,6 @@
       "isbn": "9781489633606"
     },
     {
-      "title": "Lebron James versus Michael Jordan",
-      "author": "Greenberg, Keith Elliot, 1959- author",
-      "il": "3-6",
-      "isbn": "9781728490878"
-    },
-    {
-      "title": "LeBron James vs. Michael Jordan : who would win?",
-      "author": "Greenberg, Keith Elliot, 1959- author",
-      "il": "3-6",
-      "isbn": "9781728490878"
-    },
-    {
       "title": "Leeches",
       "author": "Marsico, Katie, 1980-",
       "il": "2-5",
@@ -52108,7 +52084,13 @@
     {
       "title": "No brainer",
       "author": "Kinney, Jeff",
-      "il": "4-7",
+      "il": "2-6",
+      "isbn": "9781419766947"
+    },
+    {
+      "title": "No brainer",
+      "author": "Kinney, Jeff",
+      "il": "5-8",
       "isbn": "9781419766947"
     },
     {
@@ -53160,6 +53142,12 @@
       "author": "Tillworth, Mary",
       "il": "P-2",
       "isbn": "9780736438049"
+    },
+    {
+      "title": "Old school",
+      "author": "Kinney, Jeff",
+      "il": "2-6",
+      "isbn": "9781419717017"
     },
     {
       "title": "Old school",
@@ -56186,12 +56174,6 @@
       "isbn": "9781503828346"
     },
     {
-      "title": "Philanthroparties! : a party-planning guide for kids who want to give back",
-      "author": "Cerone, Lulu, author",
-      "il": "4-7",
-      "isbn": "9781582705873"
-    },
-    {
       "title": "Philip Reid saves the statue of freedom",
       "author": "Christie, R. Gregory, 1971-",
       "il": "1-4",
@@ -57276,12 +57258,6 @@
       "author": "Applegate, Katherine",
       "il": "3-6",
       "isbn": "9781250904362"
-    },
-    {
-      "title": "Pocket change : pitching in for a better world",
-      "author": "Mulder, Michelle, 1976-",
-      "il": "3-6",
-      "isbn": "9781459809666"
     },
     {
       "title": "Pod versus Pod",
@@ -62018,12 +61994,6 @@
       "isbn": "9781368002141"
     },
     {
-      "title": "Same, same, but different",
-      "author": "Kostecki-Shaw, Jenny Sue",
-      "il": "K-3",
-      "isbn": "9780805089462"
-    },
-    {
       "title": "Samira and the skeletons",
       "author": "Kuhn, Camilla",
       "il": "K-3",
@@ -64760,66 +64730,6 @@
       "isbn": "9781338120912"
     },
     {
-      "title": "Sir Cumference and the dragon of pi : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "3-6",
-      "isbn": null
-    },
-    {
-      "title": "Sir Cumference and the first round table : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "3-6",
-      "isbn": null
-    },
-    {
-      "title": "Sir Cumference and the Fraction Faire",
-      "author": "Neuschwander, Cindy",
-      "il": "2-5",
-      "isbn": "9781570917721"
-    },
-    {
-      "title": "Sir Cumference and the Fracton Faire : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "2-5",
-      "isbn": "9781570917721"
-    },
-    {
-      "title": "Sir Cumference and the Great Knight of Angleland : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "2-5",
-      "isbn": "9781570911699"
-    },
-    {
-      "title": "Sir Cumference and the Isle of Immeter : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "2-5",
-      "isbn": "9781570916816"
-    },
-    {
-      "title": "Sir Cumference and the off-the-charts dessert : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "2-5",
-      "isbn": "9781570911996"
-    },
-    {
-      "title": "Sir Cumference and the roundabout battle : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "2-5",
-      "isbn": "9781570917660"
-    },
-    {
-      "title": "Sir Cumference and the sword in the cone : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "3-6",
-      "isbn": null
-    },
-    {
-      "title": "Sir Cumference and the Viking's map : a math adventure",
-      "author": "Neuschwander, Cindy",
-      "il": "2-5",
-      "isbn": "9781570917929"
-    },
-    {
       "title": "Sir Ladybug",
       "author": "Tabor, Corey R.",
       "il": "K-3",
@@ -66750,12 +66660,6 @@
       "author": "Anta, Julio",
       "il": "3-6",
       "isbn": "9780593651636"
-    },
-    {
-      "title": "Speaking to your dog",
-      "author": "Rosen, Michael J.",
-      "il": "1-4",
-      "isbn": "9781640260573"
     },
     {
       "title": "Spear-nosed bats",
@@ -69890,12 +69794,6 @@
       "isbn": "9781626179646"
     },
     {
-      "title": "Sword in the cone",
-      "author": "Neuschwander, Cindy",
-      "il": "3-6",
-      "isbn": null
-    },
-    {
       "title": "Sybil Ludington's Revolutionary War story",
       "author": "Marsico, Katie, 1980-",
       "il": "2-5",
@@ -73008,12 +72906,6 @@
       "author": "Butler, Dori Hillestad",
       "il": "1-4",
       "isbn": null
-    },
-    {
-      "title": "The case of the missing carrot cake",
-      "author": "Zemke, Deborah",
-      "il": "1-4",
-      "isbn": "9781939547170"
     },
     {
       "title": "The case of the missing donut",
@@ -77620,7 +77512,7 @@
     {
       "title": "The meltdown",
       "author": "Kinney, Jeff",
-      "il": "4-7",
+      "il": "2-6",
       "isbn": "9781419727436"
     },
     {
@@ -77628,6 +77520,12 @@
       "author": "Kinney, Jeff",
       "il": "5-8",
       "isbn": "9781419741999"
+    },
+    {
+      "title": "The meltdown",
+      "author": "Kinney, Jeff",
+      "il": "4-7",
+      "isbn": "9781419727436"
     },
     {
       "title": "The memory box : a book about grief",
@@ -85238,12 +85136,6 @@
       "isbn": "9781338611946"
     },
     {
-      "title": "Tree-house Comix proudly presents Dog Man and Cat Kid",
-      "author": "Pilkey, Dav, 1966-",
-      "il": "3-6",
-      "isbn": "9781338741063"
-    },
-    {
       "title": "Tree-house Comix Proudly presents Dog Man unleashed",
       "author": "Pilkey, Dav, 1966-",
       "il": "3-6",
@@ -85350,12 +85242,6 @@
       "author": "Pilkey, Dav, 1966-",
       "il": "2-5",
       "isbn": "9781338846621"
-    },
-    {
-      "title": "Treehouse Comix proudly presents Dog Man",
-      "author": "Pilkey, Dav",
-      "il": null,
-      "isbn": null
     },
     {
       "title": "Treehouse Comix proudly presents Dog Man and Cat Kid",
